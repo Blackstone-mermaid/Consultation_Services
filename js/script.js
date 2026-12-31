@@ -4,7 +4,7 @@
 
   /* ---------- SETTINGS (edit these) ---------- */
   const CONFIG = {
-    tallyUrl: ''   // e.g. 'https://tally.so/embed/abc123'. Empty = demo form.
+    tallyUrl: 'https://tally.so/embed/o9o1oV?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1'
   };
 
   const PROJECTS = {
