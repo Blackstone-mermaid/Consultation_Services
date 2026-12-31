@@ -1,4 +1,4 @@
-/* Forma Consulting: vanilla JavaScript, no dependencies */
+/* Tilvane Studio: vanilla JavaScript, no dependencies */
 (() => {
   'use strict';
 
@@ -17,7 +17,7 @@
      Submissions are kept in sessionStorage and vanish when the tab closes.
      Replace CONFIG.tallyUrl with a real form to actually receive inquiries. */
   const DEFAULTS = { inquiries: [] };
-  const KEY = 'forma-demo';
+  const KEY = 'tilvane-demo';
   const db = (() => {
     const fresh = JSON.parse(JSON.stringify(DEFAULTS));
     try { return Object.assign(fresh, JSON.parse(sessionStorage.getItem(KEY))); }

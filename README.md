@@ -1,4 +1,4 @@
-# Forma Consulting website
+# Tilvane Studio website
 
 A single-page marketing site for a fictional business/management consulting firm,
 built for a practical screening task. Tech: HTML5, CSS3, vanilla JavaScript.
@@ -45,7 +45,7 @@ for ₹0, embed a free Tally.so form:
    ```
    git init
    git add .
-   git commit -m "Forma Consulting website"
+   git commit -m "Tilvane Studio website"
    git branch -M main
    git remote add origin https://github.com/YOUR-USERNAME/REPO.git
    git push -u origin main
